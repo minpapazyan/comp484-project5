@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 5 - CSUN Map Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <h1>Map Quiz</h1>
+        <p class="directions">
+          Please double click on the map where you think the location is.
+        </p>
+
+        <div class="stats">
+          <p><strong>Question:</strong> <span id="questionNumber">1</span> / 5</p>
+          <p><strong>Correct:</strong> <span id="correctCount">0</span></p>
+          <p><strong>Timer:</strong> <span id="timer">00:00</span></p>
+          <p><strong>Best Score:</strong> <span id="bestScore">None</span></p>
+        </div>
+
+        <h2 id="prompt">Loading map...</h2>
+        <p id="message">Double click the map to answer.</p>
+
+        <button id="nextButton" type="button" disabled>Next Location</button>
+        <button id="restartButton" type="button">Restart Quiz</button>
+
+        <div id="history"></div>
+      </section>
+
+      <section class="map-section">
+        <div id="map"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+
+    <script
+      async
+      defer
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA2eHEemrWSOp51hIMiI1mUv2miGaUT_UY&callback=initMap"
+    ></script>
+  </body>
+</html>
