@@ -1,5 +1,7 @@
 # Project 5 - CSUN Google Maps Quiz
 
+Live site: https://minpapazyan.github.io/comp484-project5/
+
 ## Files Included
 
 - index.html
